@@ -6,7 +6,7 @@ import org.springframework.stereotype.Service;
 public class BuildAnalysisService {
 
     private final AiBuildAnalysisService aiBuildAnalysisService;
-// test
+
     public BuildAnalysisService(AiBuildAnalysisService aiBuildAnalysisService) {
         this.aiBuildAnalysisService = aiBuildAnalysisService;
     }
