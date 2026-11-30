@@ -1,16 +1,10 @@
 Commit Guardian Dashboard
-Total Checks: 6
+Total Checks: 5
 Passed: 5
-Failed: 1
+Failed: 0
 Warnings: 0
-Risk Score: 30/100
+Risk Score: 20/100
 Risk Level: LOW RISK
-Risk Factors: failing tests, keyword error findings
-Keyword Findings: 1
+Risk Factors: failing tests
+Keyword Findings: 0
 AI Findings: 0
-Keyword - Root Cause: TODO detected.
-  Impact: The keyword may indicate unfinished work or prohibited output.
-  Affected File: src/main/java/org/example/service/AiBuildAnalysisService.java:25
-  Severity: ERROR
-  Recommendation: Remove or explicitly review 'TODO'.
-  Suggested Fix: Remove or explicitly review 'TODO'.

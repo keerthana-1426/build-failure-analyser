@@ -29,4 +29,9 @@ public class BuildAnalysisController {
     public String extractRelevantError(@RequestBody String buildLog) throws Exception {
         return buildAnalysisService.analyzeWithAI(buildLog, "build-log-context");
     }
+
+    @PostMapping("/extracts")
+    public String extractRelevantErrors(@RequestBody String buildLog)  {
+        return  "build-log-context";
+    }
 }
