@@ -30,10 +30,8 @@ public class BuildAnalysisController {
         return buildAnalysisService.analyzeWithAI(buildLog, "build-log-context");
     }
 
-
-        @GetMapping("/test")
-        public String test() {
-            return "OK";
-        }
-
+    @PostMapping("/extracts")
+    public String extractRelevantErrors(@RequestBody String buildLog)  {
+        return  "build-log-context";
+    }
 }
