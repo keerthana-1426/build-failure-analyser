@@ -21,6 +21,4 @@ public class AiBuildAnalysisService {   // ✅ matches file name
         result.put("suggestedFix", "Simulated fix suggestion");
         return objectMapper.writeValueAsString(result);
     }
-
-    // TODO REMOVE LATER
 }

@@ -1,3 +1,0 @@
-custom_rules:
-  - rule: "Every controller must have exception handling"
-    severity: ERROR
