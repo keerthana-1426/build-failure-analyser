@@ -1,27 +1,49 @@
+commit:
+  block_wip: false
+  require_ticket: true
+  ticket_pattern: '\b[A-Z][A-Z0-9]+-\d+\b'
+
+commit_message:
+  require_ticket: true
+  ticket_pattern: '^(Platform|JBPM|Digital Assisted-CS/VXP|Visible Straight-Talk\(POD\))\s(ACT-\d+|PCT-\d+|VBG|NOAGILE)\s(build chore|ci|story|test|style|refactor/revert|defect\s+\[fix\]\s+perf):(.*)$'
+
 checks:
-  static_analysis:
-    checkstyle: true
-    spotbugs: true
-    commands:
-      - ["./mvnw", "test"]
-      - ["mvnw.cmd", "test"]
+  dependencies: true
+  tests: true
+  security: true
+  static_analysis: true
+  branch_conflicts: true
 
 java:
   quality_checks:
     checkstyle:
       enabled: true
-      severity: warning   # still reports, but won’t block
+      severity: WARNING
+
     naming:
       enabled: true
-      severity: warning   # allows flexibility during dev
+      severity: WARNING
+
     duplication:
       enabled: false
-      severity: warning
+      severity: WARNING
+
     thread_safety:
       enabled: false
-      severity: warning
+      severity: WARNING
+
     dependency_security:
       enabled: true
-      severity: error     # keep strict for security
+      severity: ERROR
 
+keywords:
+  - keyword: "TODO"
+    severity: ERROR
+    suggestion: "Remove TODO comments before commit"
 
+custom_rules:
+  - rule: "Every controller must have exception handling"
+    severity: ERROR
+
+  - rule: "Controllers should not expose stack traces"
+    severity: ERROR

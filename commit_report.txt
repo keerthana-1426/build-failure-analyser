@@ -1,10 +1,25 @@
 Commit Guardian Dashboard
-Total Checks: 5
-Passed: 5
-Failed: 0
-Warnings: 0
-Risk Score: 20/100
-Risk Level: LOW RISK
-Risk Factors: failing tests
-Keyword Findings: 0
-AI Findings: 0
+Total Checks: 8
+Passed: 7
+Failed: 1
+Warnings: 1
+Risk Score: 40/100
+Risk Level: MEDIUM RISK
+Risk Factors: AI findings, security findings
+
+AI Findings (1)
+----------------
+Expose stack trace in controller method
+Impact: Security risk
+Affected File: src/main/java/org/example/controller/BuildAnalysisController.java
+Severity: WARNING
+Recommendation: Handle exceptions correctly
+Suggested Fix: Add proper exception handling
+
+Keyword Findings (0)
+---------------------
+No keyword findings.
+
+Static Analysis Findings (0)
+----------------------------
+No qualifying findings.
